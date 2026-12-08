@@ -1,20 +1,92 @@
-    <section id="ebooks">
-        <link rel="stylesheet" href="../style.css">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PamSTEM Ediciones | Ebooks educativos para infancias</title>
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .ebook-card { text-align: left; }
+    .ebook-card h3 { color: #7e57c2; font-size: 1.25rem; margin: 0.5rem 0; text-align: center; }
+    .ebook-card .edad { display: inline-block; background: #f3e7ff; border: 1px solid #c4a7e7; color: #5e3d8a; font-weight: 700; border-radius: 20px; padding: 2px 12px; font-size: 0.9rem; }
+    .ebook-card ul { list-style-type: disc; padding-left: 1.3rem; margin: 0.75rem 0; }
+    .ebook-card ul li { font-size: 1rem; margin-bottom: 0.3rem; }
+    .ebook-card .precio { font-size: 1.3rem; font-weight: 800; color: #7e22ce; text-align: center; margin: 0.75rem 0; }
+    .ebook-card .btn { display: block; text-align: center; }
+    .ebook-card p { text-align: left; }
+    .ebook-card .centrado { text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="menu">
+    <a href="../index.html" class="menu-link">QA Queen</a>
+    <a href="../pamstem/index.html" class="menu-link">PamSTEM</a>
+    <a href="index.html" class="menu-link">PamSTEM Ediciones</a>
+  </div>
 
+  <header>
+    <div class="hero">
+      <h1>PamSTEM Ediciones</h1>
+      <p class="subtitulo">Ebooks educativos para infancias</p>
+      <p class="frase">"Cuidar también es crear y liderar"</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="presentacion">
+      <h2>¿Qué es PamSTEM Ediciones?</h2>
+      <p>PamSTEM Ediciones es el sello editorial de PamSTEM. Aquí creo ebooks educativos para infancias, enfocados en teoría musical, danza y STEM, con un enfoque pedagógico, visual y adaptado por edad.</p>
+      <p>Un proyecto de una mamá ingeniera, educadora y artista, que cree que cuidar también es crear y liderar.</p>
+    </section>
+
+    <section id="ebooks">
       <h2>Ebooks</h2>
-      <div class="ebooks-container">
-        <a href="https://pamstem.gumroad.com/l/teoria-musical-piano-divertida-para-infancias" target="_blank" rel="noopener noreferrer">
-          <img src="images/ebook-piano.png" alt="Ebook Teoría Musical para Piano" class="ebook-img" />
-          <p>Teoría Musical para Piano Divertida para Infancias</p>
-        </a>
-        <a href="https://pamstem.gumroad.com/l/descubriendo-la-danza-un-viaje-magico-hacia-el-ballet" target="_blank" rel="noopener noreferrer">
-          <img src="images/ebook-ballet.png" alt="Ebook Descubriendo la Danza" class="ebook-img" />
-          <p>Descubriendo la Danza: Un Viaje Mágico hacia el Ballet</p>
-        </a>
+      <div class="cards-container">
+        <article class="card ebook-card">
+          <img src="../images/ebook-ballet.png" alt="Ebook Descubriendo la Danza" class="ebook-img" />
+          <h3>Descubriendo la Danza: un viaje mágico hacia el Ballet</h3>
+          <p class="centrado"><span class="edad">Para niñas de 6 a 7 años</span></p>
+          <p>Un ebook de teoría y ejercicios divertidos para una infancia en movimiento, que sueña con moverse, crear y expresarse a través del ballet.</p>
+          <ul>
+            <li>Conceptos básicos de la danza y el ballet explicados con ternura</li>
+            <li>Ejercicios lúdicos adaptados a su edad, ideales para hacer en casa</li>
+            <li>Actividades para fortalecer su expresión, ritmo, equilibrio y confianza</li>
+            <li>Recursos para madres, padres y educadores que desean acompañarlas con amor</li>
+            <li>Diploma y página de medalla para celebrar su avance</li>
+          </ul>
+          <p class="precio">$5 USD</p>
+          <a class="btn btn-lila3" href="https://pamstem.gumroad.com/l/descubriendo-la-danza-un-viaje-magico-hacia-el-ballet" target="_blank" rel="noopener noreferrer">Comprar en Gumroad</a>
+        </article>
+
+        <article class="card ebook-card">
+          <img src="../images/ebook-piano.png" alt="Ebook Teoría Musical para Piano" class="ebook-img" />
+          <h3>Descubriendo la Música con el Piano. Teoría divertida para Infancias</h3>
+          <p class="centrado"><span class="edad">Para niños y niñas de 8 a 9 años</span></p>
+          <p>21 páginas de teoría musical para aprender jugando: lectura de notas, ritmo, juegos, ejercicios creativos y un diploma final.</p>
+          <ul>
+            <li>Lectura de notas y ritmo</li>
+            <li>Juegos y ejercicios creativos</li>
+            <li>Diploma final</li>
+            <li>Formato PDF, accesible</li>
+          </ul>
+          <p class="precio">$5 USD</p>
+          <a class="btn btn-lila3" href="https://pamstem.gumroad.com/l/teoria-musical-piano-divertida-para-infancias" target="_blank" rel="noopener noreferrer">Comprar en Gumroad</a>
+        </article>
       </div>
+      <p>Ideal para vacaciones, tardes creativas, clases en casa o como primer acercamiento al mundo del ballet y la música.</p>
     </section>
 
     <section id="extra-imagen">
       <h2>Con PamSTEM Ediciones</h2>
-      <img src="images/foto-con-ebooks-y-logo.png" alt="Lidia Pamela con ebooks y logo PamSTEM Ediciones" class="foto-extra" />
+      <img src="../images/foto-con-ebooks-y-logo.png" alt="Lidia Pamela con ebooks y logo PamSTEM Ediciones" class="foto-extra" />
+      <p>Soy Lidia Pamela, mamá, ingeniera, educadora y artista. Creo estos ebooks con amor para que las infancias aprendan jugando.</p>
+      <p>Sígueme en Instagram como <a href="https://www.instagram.com/pam.stem/" target="_blank" rel="noopener noreferrer">@pam.stem</a></p>
     </section>
+  </main>
+
+  <footer>
+    <p>PamSTEM Ediciones · Lidia Pamela Rodríguez Vigueras</p>
+    <p><a href="../index.html">Volver a mi portafolio</a></p>
+  </footer>
+</body>
+</html>
