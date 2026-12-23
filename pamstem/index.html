@@ -1,125 +1,134 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PamSTEM - Inspiración STEM para niñas y cuidadoras</title>
-  <link rel="stylesheet" href="../styles.css" /> <!-- usamos el mismo estilo -->
-  <link rel="stylesheet" href="style.css">
-
-  <style>
-    .iframe-container {
-      width: 100%;
-      max-width: 1000px;
-      height: 600px;
-      margin: 20px auto;
-      border: 3px solid #e89982; /* tono damasco */
-      border-radius: 12px;
-      overflow: hidden;
-    }
-    iframe {
-      width: 100%;
-      height: 100%;
-      border: none;
-    }
-    .btn-pamsteam {
-      display: inline-block;
-      padding: 12px 24px;
-      background: #e89982;
-      color: #fff;
-      font-weight: bold;
-      border-radius: 8px;
-      text-decoration: none;
-      font-family: 'Quicksand', sans-serif;
-      margin: 0 auto 20px auto;
-      text-align: center;
-      cursor: pointer;
-      transition: background-color 0.3s ease;
-    }
-    .btn-pamsteam:hover {
-      background-color: #d87e6f;
-    }
-    .button-container {
-      text-align: center;
-    }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PamSTEM - Inspiración STEM para niñas y cuidadoras</title>
+<meta name="description" content="PamSTEM: Website QA Review, mentorías, PAP con Pam, Mujeres STEM, blog y arte textil. Ayudo a que la tecnología funcione bien y a que más mujeres se sientan parte de ella." />
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Quicksand','Segoe UI',Tahoma,sans-serif; background:#ffffff; color:#333; line-height:1.55; font-size:17px; }
+  header { background-color:#c4a7e7; color:#fff; text-align:center; padding:26px 18px 22px; border-bottom:5px solid #f2c94c; }
+  header h1 { font-size:2.5rem; margin-bottom:.3rem; }
+  header h2 { color:#fff; font-size:1.15rem; margin-bottom:.6rem; }
+  header p { max-width:640px; margin:0 auto 1rem; }
+  header p.frase-principal { max-width:none; }
+  @media (min-width:700px){ header p.frase-principal { white-space:nowrap; font-size:1.05rem; } }
+  nav a { color:#fff; text-decoration:none; margin:0 8px; font-weight:700; display:inline-block; padding:.35rem .2rem; }
+  nav a:hover { text-decoration:underline; }
+  section { padding:26px 18px; max-width:900px; margin:auto; }
+  h2.titulo { color:#5e4b8b; text-align:center; font-size:1.6rem; margin-bottom:.4rem; }
+  .subtexto { text-align:center; color:#5b3a8e; margin-bottom:1.3rem; }
+  /* Opciones claras: una tarjeta grande por destino */
+  .opciones { display:grid; grid-template-columns:1fr; gap:14px; max-width:640px; margin:0 auto; }
+  @media (min-width:640px){ .opciones{ grid-template-columns:1fr 1fr; } }
+  .opcion { display:block; text-decoration:none; background:#c4a7e7; border-radius:16px; padding:20px; text-align:center; box-shadow:0 4px 14px rgba(196,167,231,.55); }
+  .opcion h3 { color:#fff; font-size:1.3rem; margin-bottom:.35rem; }
+  .opcion p { color:#ffffff; font-size:1rem; }
+  .opcion:active { transform:scale(.99); }
+  /* Video, como el actual */
+  #video-pamstem { background-color:#f9f0fb; border-radius:20px; text-align:center; margin-top:10px; }
+  #video-pamstem h2 { color:#8b45c6; margin-bottom:.8rem; }
+  #video-pamstem p { color:#5e3d8a; max-width:620px; margin:0 auto 1.2rem; }
+  .video-wrapper { width:100%; max-width:400px; aspect-ratio:9/16; margin:0 auto; border-radius:12px; overflow:hidden; background:#000; }
+  .video-wrapper iframe { width:100%; height:100%; border:0; }
+  /* Proyectos, como los actuales */
+  .proyectos-tec { text-align:center; background-color:#f8f5fc; border-top:3px solid #c084fc; max-width:none; }
+  .proyectos-tec .inner { max-width:900px; margin:auto; }
+  .grid-proyectos { display:grid; grid-template-columns:1fr; gap:16px; max-width:900px; margin:0 auto; }
+  @media (min-width:640px){ .grid-proyectos{ grid-template-columns:1fr 1fr; } }
+  .proyecto-card { background:#fff; border:2px solid #e9d5ff; border-radius:14px; padding:20px; text-align:left; }
+  .proyecto-card h3 { color:#7e22ce; font-size:1.2rem; margin-bottom:.5rem; }
+  .proyecto-card p { color:#4b5563; margin-bottom:.7rem; }
+  .proyecto-card a { color:#7e22ce; font-weight:700; text-decoration:none; }
+  .contacto { text-align:center; }
+  .contacto a { color:#7e22ce; font-weight:700; text-decoration:none; }
+  footer { background-color:#c4a7e7; color:#fff; text-align:center; padding:18px 14px; margin-top:10px; }
+  footer a { color:#fff; font-weight:700; }
+</style>
 </head>
 <body>
-  <header>
-    <h1>PamSTEM</h1>
-    <h2>QA Engineer certificada | Diplomado Mujeres Líderes</h2>
-<p>Especialista en pruebas funcionales y automatización. Inspiro a niñas y cuidadores a aprender STEM con creatividad.
-</p>
-    <nav>
-      <a href="../index.html">Volver al inicio</a>
-    </nav>
-  </header>
-<section id="video-pamstem">
-  <h2>🎥 Mi Propósito con PamSTEM</h2>
-  <p>
-    Un mensaje corto donde explico por qué creé PamSTEM: para que las mujeres cuidadoras
-    tengan un lugar en la tecnología, construyan liderazgo y logren independencia económica.
-  </p>
-<div class="video-container">
-  <div class="video-wrapper">
-    <iframe src="https://www.youtube.com/embed/vDoEyMuZ8Eo"
-      title="Mi propósito con PamSTEM"
-      frameborder="0"
-      allowfullscreen>
-    </iframe>
-  </div>
-</div>
 
+<header>
+  <h1>PamSTEM</h1>
+  <h2>Quality Assurance Engineer certificada | Diplomado Mujeres Líderes</h2>
+  <p class="frase-principal">Ayudo a que la tecnología funcione bien y a que más mujeres se sientan parte de ella.</p>
+  <nav>
+    <a href="../index.html">Volver al inicio</a>
+  </nav>
+</header>
+
+<section id="opciones">
+  <h2 class="titulo">¿Qué buscas? 💜</h2>
+  <p class="subtexto">Toca una opción y vas directo</p>
+  <div class="opciones">
+    <a class="opcion" href="https://www.instagram.com/pam.stem/" target="_blank" rel="noopener noreferrer">
+      <h3>🔎 Website QA Review</h3>
+      <p>Reviso que tu sitio web funcione bien. Informe con evidencia.</p>
+      <p><strong>Cotiza tu sitio por DM →</strong></p>
+    </a>
+    <a class="opcion" href="https://www.instagram.com/pam.stem/" target="_blank" rel="noopener noreferrer">
+      <h3>🌸 Mentorías 1:1</h3>
+      <p>Aprende QA e IA paso a paso, a tu ritmo.</p>
+      <p><strong>Preguntar por mentorías →</strong></p>
+    </a>
+    <a class="opcion" href="https://mirar-escuchar-conectar.lovable.app" target="_blank" rel="noopener noreferrer">
+      <h3>🐑 PAP con Pam</h3>
+      <p>Primeros auxilios psicológicos con Lanita</p>
+    </a>
+    <a class="opcion" href="https://www.instagram.com/mujeresstem_enyucatan/" target="_blank" rel="noopener noreferrer">
+      <h3>💜 Mujeres STEM</h3>
+      <p>Mujeres de ciencia y tecnología en Yucatán</p>
+    </a>
+    <a class="opcion" href="blog/index.html">
+      <h3>📝 Blog PamSTEM</h3>
+      <p>STEM, mujeres líderes y educación</p>
+    </a>
+    <a class="opcion" href="pamsteam/index.html">
+      <h3>🎨🧶 PamSteAm</h3>
+      <p>Arte textil, tejido y creatividad</p>
+    </a>
+  </div>
 </section>
 
-  <div class="cards-container">
 
-  <a href="blog/index.html" class="card-link">
-    <div class="card">
-      <h3>📝 Blog PamSTEM</h3>
-      <p>Artículos sobre STEM, mujeres líderes y educación para cuidadoras.</p>
-    </div>
-  </a>
-
-  <a href="../pamsteAm/index.html" class="card-link">
-    <div class="card">
-      <h3>🎨🧶 PamSteAm</h3>
-      <p>Galería de arte textil & visual: tejido, IA y creatividad femenina.</p>
-    </div>
-  </a>
-
-</div>
 
 <section id="proyectos" class="proyectos-tec">
-  <h2>🚀 Proyectos Tecnológicos</h2>
-  <p class="subtexto">Tecnología con propósito, cuidado y visión femenina</p>
-
-  <div class="grid-proyectos">
-    <div class="proyecto-card">
-      <h3>🧠 App de Primeros Auxilios Emocionales</h3>
-      <p>Aplicación móvil con IA para acompañar crisis emocionales de forma humana, ética y segura.</p>
-    </div>
-
-    <div class="proyecto-card">
-      <h3>👤 FamilyTech: Historia Familiar + IA</h3>
-      <p>Streaming en vivo, tutoriales y guía para usar FamilySearch con herramientas digitales.</p>
-    </div>
-
-    <div class="proyecto-card">
-      <h3>👧 STEM para niñas y cuidadoras</h3>
-      <p>Material educativo, inspiración y comunidad para formar líderes desde el cuidado.</p>
-    </div>
-
-    <div class="proyecto-card">
-      <h3>🤖 Educación e IA</h3>
-      <p>Prompts, recursos digitales y formación tecnológica accesible para todas las edades.</p>
+  <div class="inner">
+    <h2 class="titulo">🚀 Más proyectos</h2>
+    <p class="subtexto">Tecnología con propósito, cuidado y visión femenina</p>
+    <div class="grid-proyectos">
+      <div class="proyecto-card">
+        <h3>🎤 Talleres y charlas</h3>
+        <p>Charla de PAP con Pam y taller Mamá Tech en Yucatán Tech Week. Talleres en México STEM Week.</p>
+        <a href="../contacto/index.html">Invitarme a tu evento →</a>
+      </div>
+      <div class="proyecto-card">
+        <h3>🌳 Mayapuchitos: Historia familiar, genealogía y tecnología</h3>
+        <p>Tutoriales y herramientas para conocer más de ti y tu historia.</p>
+        <a href="blog/index.html">Leer en mi blog →</a>
+      </div>
+      <div class="proyecto-card">
+        <h3>🤖 Educación e IA</h3>
+        <p>Guías y formación tecnológica accesible para todas las edades.</p>
+        <a href="../pamstemediciones/index.html">Ver mis guías →</a>
+      </div>
+      <div class="proyecto-card">
+        <h3>🌱 Movimiento STEM+</h3>
+        <p>Parte del Ecosistema STEM+ 2026, con actividades para México STEM Week.</p>
+        <a href="https://v.pok.tech/r/1b73f2ba-0e9a-42e2-ae90-1a0d174e403f" target="_blank" rel="noopener noreferrer">Ver constancia →</a>
+      </div>
     </div>
   </div>
 </section>
 
+<section class="contacto">
+  <h2 class="titulo">¿Hablamos? 💜</h2>
+  <p class="subtexto"><a href="../contacto/index.html">Ir a Contacto →</a></p>
+</section>
 
-  <footer>
-    <p>© 2025 PamSTEM</p>
-  </footer>
+<footer>
+  <p>© 2026 PamSTEM</p>
+</footer>
 </body>
 </html>
