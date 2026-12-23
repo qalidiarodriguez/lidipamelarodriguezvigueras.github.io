@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Website QA Review | PamSTEM</title>
+<meta name="description" content="Website QA Review: evaluación independiente de la calidad de tu sitio web, con informe, evidencias y recomendaciones claras. Cotización por proyecto según su alcance." />
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Quicksand','Segoe UI',Tahoma,sans-serif; background:#ffffff; color:#333; line-height:1.55; font-size:17px; }
+  header { background-color:#c4a7e7; color:#fff; text-align:center; padding:26px 18px 22px; border-bottom:5px solid #f2c94c; }
+  header h1 { font-size:2.5rem; margin-bottom:.3rem; }
+  header h2 { color:#fff; font-size:1.15rem; margin-bottom:.6rem; }
+  header p { max-width:640px; margin:0 auto 1rem; }
+  header p.frase-principal { max-width:none; }
+  @media (min-width:700px){ header p.frase-principal { white-space:nowrap; font-size:1.05rem; } }
+  nav a { color:#fff; text-decoration:none; margin:0 8px; font-weight:700; display:inline-block; padding:.35rem .2rem; }
+  nav a:hover { text-decoration:underline; }
+  section { padding:26px 18px; max-width:900px; margin:auto; }
+  h2.titulo { color:#5e4b8b; text-align:center; font-size:1.6rem; margin-bottom:.4rem; }
+  .subtexto { text-align:center; color:#5b3a8e; margin-bottom:1.3rem; }
+  /* Opciones claras: una tarjeta grande por destino */
+  .opciones { display:grid; grid-template-columns:1fr; gap:14px; max-width:640px; margin:0 auto; }
+  @media (min-width:640px){ .opciones{ grid-template-columns:1fr 1fr; } }
+  .opcion { display:block; text-decoration:none; background:#c4a7e7; border-radius:16px; padding:20px; text-align:center; box-shadow:0 4px 14px rgba(196,167,231,.55); }
+  .opcion h3 { color:#fff; font-size:1.3rem; margin-bottom:.35rem; }
+  .opcion p { color:#ffffff; font-size:1rem; }
+  .opcion:active { transform:scale(.99); }
+  /* Video, como el actual */
+  #video-pamstem { background-color:#f9f0fb; border-radius:20px; text-align:center; margin-top:10px; }
+  #video-pamstem h2 { color:#8b45c6; margin-bottom:.8rem; }
+  #video-pamstem p { color:#5e3d8a; max-width:620px; margin:0 auto 1.2rem; }
+  .video-wrapper { width:100%; max-width:400px; aspect-ratio:9/16; margin:0 auto; border-radius:12px; overflow:hidden; background:#000; }
+  .video-wrapper iframe { width:100%; height:100%; border:0; }
+  /* Proyectos, como los actuales */
+  .proyectos-tec { text-align:center; background-color:#f8f5fc; border-top:3px solid #c084fc; max-width:none; }
+  .proyectos-tec .inner { max-width:900px; margin:auto; }
+  .grid-proyectos { display:grid; grid-template-columns:1fr; gap:16px; max-width:900px; margin:0 auto; }
+  @media (min-width:640px){ .grid-proyectos{ grid-template-columns:1fr 1fr; } }
+  .proyecto-card { background:#fff; border:2px solid #e9d5ff; border-radius:14px; padding:20px; text-align:left; }
+  .proyecto-card h3 { color:#7e22ce; font-size:1.2rem; margin-bottom:.5rem; }
+  .proyecto-card p { color:#4b5563; margin-bottom:.7rem; }
+  .proyecto-card a { color:#7e22ce; font-weight:700; text-decoration:none; }
+  .contacto { text-align:center; }
+  .contacto a { color:#7e22ce; font-weight:700; text-decoration:none; }
+  footer { background-color:#c4a7e7; color:#fff; text-align:center; padding:18px 14px; margin-top:10px; }
+  footer a { color:#fff; font-weight:700; }
+
+  .texto { max-width:680px; margin:0 auto; color:#4b5563; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🔎 Website QA Review</h1>
+  <p class="frase-principal">Tu sitio web merece algo más que verse bien: también debe funcionar bien.</p>
+  <nav><a href="../index.html">Volver a PamSTEM</a></nav>
+</header>
+<section>
+  <h2 class="titulo">¿Qué reviso? 💜</h2>
+  <p class="subtexto">Desde la mirada de quien usa tu sitio, según el alcance acordado</p>
+  <div class="grid-proyectos">
+    <div class="proyecto-card"><h3>🧭 Navegación y formularios</h3><p>Botones, enlaces y formularios: que cada cosa lleve a donde promete.</p></div>
+    <div class="proyecto-card"><h3>🛤️ Flujos principales</h3><p>Contactar, registrarse, comprar o enviar información, de principio a fin.</p></div>
+    <div class="proyecto-card"><h3>📱 Móvil y computadora</h3><p>Cómo se ve y se usa tu sitio en distintos dispositivos y pantallas.</p></div>
+    <div class="proyecto-card"><h3>💡 Claridad y errores</h3><p>Mensajes de error, comportamientos inesperados y si se entiende qué hacer en cada pantalla.</p></div>
+  </div>
+</section>
+<section class="proyectos-tec"><div class="inner">
+  <h2 class="titulo">¿Cómo trabajamos? 🌸</h2>
+  <p class="subtexto">No necesitas saber de tecnología: yo te hago las preguntas</p>
+  <div class="grid-proyectos">
+    <div class="proyecto-card"><h3>1. Me cuentas tu proyecto</h3><p>Qué es tu sitio, en qué etapa está y qué te preocupa.</p></div>
+    <div class="proyecto-card"><h3>2. Te propongo la estrategia</h3><p>Tú no eliges entre pruebas manuales o automatizadas: yo te recomiendo lo que tu proyecto necesita.</p></div>
+    <div class="proyecto-card"><h3>3. Reviso con evidencia</h3><p>Ejecuto las pruebas acordadas y registro cada hallazgo con capturas y pasos para reproducirlo.</p></div>
+    <div class="proyecto-card"><h3>4. Recibes tu informe</h3><p>Hallazgos ordenados por prioridad, con recomendaciones claras para corregir con confianza.</p></div>
+  </div>
+</div></section>
+<section>
+  <h2 class="titulo">Cotización por proyecto 💜</h2>
+  <p class="texto">Cada proyecto se cotiza según su alcance, por eso no publico precios fijos: un portafolio pequeño no necesita lo mismo que una tienda en línea. Ningún trabajo comienza sin alcance, entregables, precio y plazo aprobados por escrito.</p>
+  <p class="texto" style="margin-top:1rem;">Mi servicio es evaluarlo y documentarlo: no incluye desarrollo web, ciberseguridad, certificación de accesibilidad ni auditoría SEO especializada.</p>
+</section>
+<section class="contacto">
+  <h2 class="titulo">¿Conversamos sobre tu proyecto? 💜</h2>
+  <p class="subtexto"><a href="https://www.instagram.com/pam.stem/" target="_blank" rel="noopener noreferrer">Cotiza tu sitio por DM →</a></p>
+  <p class="subtexto"><a href="../../contacto/index.html">Ir a Contacto →</a></p>
+</section>
+<footer>© 2026 PamSTEM</footer>
+</body>
+</html>
