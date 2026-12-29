@@ -5,7 +5,15 @@
   html {
     scroll-behavior: smooth;
   }
-  </style>
+    .acciones-qa { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:18px; }
+  .acciones-qa a { background:#7e22ce; color:#fff; text-decoration:none; font-weight:700; padding:12px 18px; border-radius:999px; }
+  .acciones-qa a.secundario { background:#fff; color:#7e22ce; border:2px solid #c4a7e7; }
+  #casos { max-width:1000px; margin:44px auto; padding:0 18px; text-align:center; }
+  #casos h2 { color:#5e4b8b; }
+  #casos .intro-casos { max-width:720px; margin:0 auto 22px; color:#5b3a8e; }
+  #casos .proyecto { text-align:left; }
+  #casos .proyecto p { margin:.45rem 0; }
+</style>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Lidia Pamela Rodriguez Vigueras | QA Engineer & Fundadora PamSTEM</title>
@@ -19,8 +27,14 @@
       </div>
 
       <h1>Lidia Pamela Rodriguez Vigueras</h1>
-      <p class="subtitulo">Fundadora de PamSTEM | QA Queen 👑</p>
+      <p class="subtitulo">Quality Assurance Engineer certificada | Fundadora de PamSTEM · QA Queen 👑</p>
+      <p>Pruebas funcionales, APIs y automatización con evidencia clara.</p>
       <p class="frase">"El cuidado también crea tecnología"</p>
+      <div class="acciones-qa">
+        <a href="#casos">Ver mis casos</a>
+        <a class="secundario" href="pamstem/certificado-qa-engineer/index.html">Ver mi certificado</a>
+        <a class="secundario" href="contacto/index.html">Escríbeme</a>
+      </div>
     </div>
   </header>
 
@@ -41,6 +55,41 @@
   </div>
 
   <main>
+    <section id="casos">
+      <h2>⭐ Casos QA destacados</h2>
+      <p class="intro-casos">Cuatro ejemplos de cómo trabajo: el problema, lo que hice y la evidencia que quedó.</p>
+      <div class="grid-proyectos">
+        <div class="proyecto">
+          <h3>📻 Radio Factor 90s · QA móvil real</h3>
+          <p><strong>Problema:</strong> una radio web real se detenía o se apagaba en el teléfono.</p>
+          <p><strong>Lo que hice:</strong> probé en Android e iPhone el segundo plano, la pantalla bloqueada, los controles multimedia y qué pasa al abrir YouTube.</p>
+          <p><strong>Evidencia:</strong> plan de pruebas, casos PASS/FAIL, evidencia e informe para su dueño.</p>
+          <a href="https://github.com/qalidiarodriguez/qa-radio-factor-90s" target="_blank" rel="noopener noreferrer">Ver repositorio →</a>
+        </div>
+        <div class="proyecto">
+          <h3>🐑 PAP con Pam · Testing de IA</h3>
+          <p><strong>Problema:</strong> una IA que acompaña en crisis no responde igual dos veces y debe conocer su límite.</p>
+          <p><strong>Lo que hice:</strong> diseñé casos de prueba y validé respuestas, casos límite y detección de riesgo.</p>
+          <p><strong>Evidencia:</strong> repositorio de pruebas QA.</p>
+          <a href="https://github.com/qalidiarodriguez/pap-de-pam-qa-tests" target="_blank" rel="noopener noreferrer">Ver repositorio de pruebas →</a>
+        </div>
+        <div class="proyecto">
+          <h3>Postman · API Testing</h3>
+          <p><strong>Problema:</strong> validar que una API responda como debe.</p>
+          <p><strong>Lo que hice:</strong> pruebas de APIs REST con validaciones y assertions en Postman.</p>
+          <p><strong>Evidencia:</strong> colección y repositorio público.</p>
+          <a href="https://github.com/qalidiarodriguez/postman-api-tests-tripleten" target="_blank" rel="noopener noreferrer">Ver repositorio →</a>
+        </div>
+        <div class="proyecto">
+          <h3>Selenium · Urban Routes</h3>
+          <p><strong>Problema:</strong> comprobar flujos web completos sin depender solo de pruebas manuales.</p>
+          <p><strong>Lo que hice:</strong> automatización end-to-end con Python y Selenium.</p>
+          <p><strong>Evidencia:</strong> repositorio del proyecto.</p>
+          <a href="https://github.com/qalidiarodriguez/qa-project-Urban-Routes-es" target="_blank" rel="noopener noreferrer">Ver repositorio →</a>
+        </div>
+      </div>
+    </section>
+
     <section id="video-cv" style="text-align:center; margin: 50px 0;">
       <h2 style="color:#c4a7e7; font-family:'Quicksand', sans-serif;">🎥 Mi Video CV</h2>
       <p style="font-weight:bold; color:#6b21a8; margin-bottom:5px;">
